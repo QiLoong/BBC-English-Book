@@ -1,0 +1,35 @@
+{
+  "name": "Real Easy English",
+  "level": "Easy",
+  "cover": "cover.jpg",
+  "units": [
+    {
+      "title": "260828_Talking_about_housework",
+      "filename": "260828_Talking_about_housework"
+    },    
+    {
+      "title": "260821_Talking_about_coffee",
+      "filename": "260821_Talking_about_coffee"
+    },    
+    {
+      "title": "260814_Talking_about_being_grumpy",
+      "filename": "260814_Talking_about_being_grumpy"
+    },
+    {
+      "title": "260807_Talking_about_spicy_food",
+      "filename": "260807_Talking_about_spicy_food"
+    },
+    {
+      "title": "260731_Talking_about_cities",
+      "filename": "260731_Talking_about_cities"
+    },
+    {
+      "title": "260724_Talking_about_family_trees",
+      "filename": "260724_Talking_about_family_trees"
+    },
+    {
+      "title": "260717_Talking_about_hair",
+      "filename": "260717_Talking_about_hair"
+    }
+  ]
+}

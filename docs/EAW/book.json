@@ -1,0 +1,32 @@
+{
+  "name": "English at Work",
+  "level": "Easy",
+  "cover": "eaw.png",
+  "units": [
+    {
+      "title": "00 - Introduction",
+      "filename": "00 - Introduction"
+    },    
+    {
+      "title": "01 - Language for interviews",
+      "filename": "01 - Language for interviews"
+    },
+    {
+      "title": "02 - The Interruption",
+      "filename": "02 - The Interruption"
+    },
+    {
+      "title": "03 - The Crisis",
+      "filename": "03 - The Crisis"
+    },
+    {
+      "title": "04 - Doing Lunch",
+      "filename": "04 - Doing Lunch"
+    },
+    {
+      "title": "05 - Polite requests",
+      "filename": "05 - Polite requests"
+    }
+
+  ]
+}
